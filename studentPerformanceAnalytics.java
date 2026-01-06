@@ -17,11 +17,11 @@ public class StudentPerformanceAnalytics {
 
             total = total + score;
 
-            if (score < 50) {                    // if/else change
+            if (score < 50) {                   
                 System.out.println("Status: Fail");
-            } else if (score >= 85) {            // if/else change
+            } else if (score >= 85) {          
                 System.out.println("Status: Excellent");
-            } else {                             // if/else change
+            } else {                           
                 System.out.println("Status: Pass");
             }
         }
@@ -31,4 +31,5 @@ public class StudentPerformanceAnalytics {
 
         scanner.close();
     }
+
 }
